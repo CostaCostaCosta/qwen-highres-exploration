@@ -279,3 +279,7 @@ datasets_bak
 eval/results*
 
 .DS_Store
+
+# Sensitive documents - do not commit
+sample_documents/
+processed_docs/
